@@ -97,6 +97,19 @@ figure), `hash_batch.py`, `hash_summary.py`.
   weights down-weight low-SNR picks but a manual/ML polarity re-pick would improve
   individual mechanisms. The stacked direction is robust regardless.
 
+## Manuscript (2026-11-27)
+
+Draft v0.1 at `manuscript/yogya2006_stress_mechanisms.md` (~2,900 words):
+"Stress state of the 2006 Yogyakarta (Mw 6.4) aftershock sequence from
+full-waveform moment tensors and first-motion focal mechanisms." Full structure
+(abstract → data → methods → results → discussion → conclusions → data/code →
+6 figures → refs). Headline: two independent methods give WNW–ESE extension
+(MT N106°E, first-motion N102°E) agreeing within ~4°; full tensor & full stress
+tensor NOT resolved. This is the **mechanism/stress paper**, complementary to the
+catalogue data paper (`manuscript/yogya2006_datamine.md`). Emailed to the user
+(maswiet@gmail.com) with hash_summary / hash_beachball_map / firstmotion figures.
+Open: venue (GJI/Seismica/JAG), author list, Fig. 1 assembly, verify Ramdhan 2025.
+
 ## Tectonic reading
 
 WNW–ESE horizontal extension / NNE SHmax in transtension is consistent with the

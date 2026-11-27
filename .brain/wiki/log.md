@@ -558,3 +558,15 @@ Allowed types: `setup`, `ingest`, `query`, `lint`, `maintenance`, `export`, `imp
   waveform fit. Strong corroboration of WNW–ESE extension / NNE SHmax.
 - **Follow-ups:** ML/manual polarity re-pick to tighten per-event mechanisms; formal
   stress inversion on the first-motion mechanism set; map of first-motion beachballs.
+
+## [2026-11-27] query | Draft manuscript: aftershock stress from moment tensors + first motions
+- **Trigger:** user — "write manuscript draft" (+ "update to email maswiet@gmail.com").
+- **Files changed:** `wiki/outputs/yogya-2006-moment-tensor-stress.md` (manuscript
+  section), `wiki/log.md`. Deliverable (untracked, not committed per policy):
+  `manuscript/yogya2006_stress_mechanisms.md` (~2,900 words).
+- **Key result:** Wrote the mechanism/stress paper (complementary to the catalogue
+  data paper). Two-method convergence (MT N106°E, first-motion N102°E extension,
+  within ~4°) is the headline; full tensor & stress tensor explicitly unresolved.
+  Draft + 3 figures emailed to the user (maswiet@gmail.com).
+- **Follow-ups:** choose venue (GJI/Seismica/JAG) + author list; assemble Fig. 1
+  (tectonic setting); verify Ramdhan et al. 2025 citation; finalise refs.
