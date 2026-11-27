@@ -570,3 +570,13 @@ Allowed types: `setup`, `ingest`, `query`, `lint`, `maintenance`, `export`, `imp
   Draft + 3 figures emailed to the user (maswiet@gmail.com).
 - **Follow-ups:** choose venue (GJI/Seismica/JAG) + author list; assemble Fig. 1
   (tectonic setting); verify Ramdhan et al. 2025 citation; finalise refs.
+
+## [2026-11-27] query | Manuscript Fig. 1 — tectonic setting map
+- **Trigger:** user — "rakit Fig. 1 peta setting tektonik".
+- **Files changed:** `wiki/log.md`. Deliverables (untracked): `eqt/scripts/fig01_tectonic_setting.py`,
+  `eqt/figures/fig01_tectonic_setting.png`; manuscript Fig.1 reference updated.
+- **Key result:** pygmt setting map on PUSGEN 2024 traces (Opak/Mataram×2/Merapi-Merbabu)
+  + inferred Ngalang trend (dashed), GrowClust aftershocks coloured by depth (shallow SW at
+  Opak → deep NE), 13 named XN stations, 2006 GCMT beachball (232/86/-13) + 4-agency epicentre
+  spread, Merapi, towns, Java inset. Confirms aftershock cloud sits E of the Opak surface trace.
+- **Follow-ups:** minor label-overlap nudges if needed; venue/author list still open.
